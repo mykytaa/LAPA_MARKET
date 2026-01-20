@@ -1,0 +1,15 @@
+{
+  "name": "mega-market-root",
+  "private": true,
+  "scripts": {
+    "backend": "cd admin-api/api && npm install && npm start",
+    "admin": "cd admin-api/admin && npm install && npm start",
+    "start:all": "node scripts/start_all.js",
+    "shop": "cd mini-app && npm install && npm run start:prod",
+    "start": "npm run start:all",
+    "import:collar": "node scripts/import_from_xml.cjs \"https://b2b.collar.com/data/b4bd3031bea436b0723f5fd0c10fa897.xml\" \"admin-api/data/db.json\" all"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^4.3.6"
+  }
+}

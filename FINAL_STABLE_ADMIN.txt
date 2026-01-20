@@ -1,0 +1,6 @@
+FINAL STABLE ADMIN (FULL REBUILD v16)
+- Admin UI rewritten from scratch (only Products + Orders).
+- Fixed db.json: ensured orders[] and roles exist (avoid server crash).
+- Keeps API and mini-app as-is.
+
+Generated: 2026-01-12T20:37:50.518887Z

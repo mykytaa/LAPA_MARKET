@@ -1,0 +1,18 @@
+{
+  "name": "mega-market-admin",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vite --host --port 4242 --strictPort",
+    "build": "vite build",
+    "preview": "vite preview --host --port 4242 --strictPort"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10",
+    "@vitejs/plugin-react": "^4.3.4"
+  }
+}
